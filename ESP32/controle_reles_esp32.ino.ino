@@ -56,3 +56,4 @@ void loop() {
 
   digitalWrite(RELE, motorLigado ? HIGH : LOW);
 }
+// Versao 1.1 - Teste de controle de versoes no GitHub
